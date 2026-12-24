@@ -46,13 +46,6 @@ Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
 4. **Product performance:** Laptop was the top product by sales ($152,190.00), followed by Desk ($83,793.00) and Monitor ($60,957.00).
 5. **Profitability:** Overall profit margin was 31.74%. Office Supplies has a relatively high margin despite lower revenue, so evaluate both revenue and profit before changing the product mix.
 
-## Recommendations
-- Investigate October's sales decline and November's recovery using promotion, inventory and customer data.
-- Review the factors behind Ontario's leading sales performance.
-- Monitor inventory and profitability for high-revenue products such as Laptop.
-- Explore responsible cross-selling and bundling opportunities for Office Supplies.
-- Track sales, profit and profit margin together.
-
 ## Data Limitation
 This is a synthetic practice dataset, not actual company data. The analysis describes patterns in the sample and does not prove their causes. Validate recommendations with additional business information.
 
